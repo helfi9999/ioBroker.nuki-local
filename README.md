@@ -503,4 +503,4 @@ Initial functional development version.
 
 [MIT License](LICENSE)
 
-Copyright (c) 2026 helfi9999 <helfi9999@gmail.com>
+Copyright (c) 2026-2027 helfi9999 <helfi9999@gmail.com>
